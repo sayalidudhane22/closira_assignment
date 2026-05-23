@@ -136,12 +136,3 @@ This dual-call design is intentional — see `prompt_design.md` for full reasoni
 
 ---
 
-## Video Walkthrough
-
-[Link to video walkthrough — to be added before submission]
-
-The walkthrough covers:
-- Running each of the 5 test scenarios live
-- Explaining the dual-call escalation design
-- Showing the escalation log output
-- Discussing trade-offs and production considerations
