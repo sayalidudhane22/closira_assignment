@@ -1,0 +1,65 @@
+{
+  "business": {
+    "name": "Bloom Aesthetics Clinic",
+    "type": "Aesthetic Clinic (SMB)",
+    "hours": "Monday to Saturday, 9 AM – 7 PM",
+    "closed": "Sundays and UK public holidays"
+  },
+  "services": [
+    {
+      "name": "Botox",
+      "price_from": 200,
+      "currency": "GBP",
+      "notes": "Prices vary by area treated. Consultation required for first-time clients."
+    },
+    {
+      "name": "Dermal Fillers",
+      "price_from": 250,
+      "currency": "GBP",
+      "notes": "Lip, cheek, and jawline fillers available. Results last 6–18 months."
+    },
+    {
+      "name": "Initial Consultation",
+      "price_from": 0,
+      "currency": "GBP",
+      "notes": "Free of charge. Available in-person or via video call."
+    }
+  ],
+  "booking": {
+    "channels": ["WhatsApp", "Website"],
+    "cancellation_policy": "24-hour notice required to avoid a cancellation fee.",
+    "deposit": "A deposit may be required for some treatments."
+  },
+  "escalation_rules": [
+    "Customer submits a complaint",
+    "Customer asks a medical question (e.g., suitability, side effects, interactions)",
+    "Customer requests a price negotiation or discount",
+    "AI cannot confidently answer after 2 consecutive unanswered questions"
+  ],
+  "faq": [
+    {
+      "q": "How much does Botox cost?",
+      "a": "Botox treatments start from £200. The final price depends on the number of areas treated. We recommend booking a free consultation so our practitioner can give you an accurate quote."
+    },
+    {
+      "q": "How much do fillers cost?",
+      "a": "Dermal fillers start from £250. We offer lip, cheek, and jawline fillers. Results typically last between 6 and 18 months."
+    },
+    {
+      "q": "Is the consultation free?",
+      "a": "Yes, initial consultations are completely free of charge and available both in-person and via video call."
+    },
+    {
+      "q": "What are your opening hours?",
+      "a": "We are open Monday to Saturday, 9 AM to 7 PM. We are closed on Sundays and UK public holidays."
+    },
+    {
+      "q": "How do I book an appointment?",
+      "a": "You can book via WhatsApp or through our website. Please note that cancellations require 24 hours notice to avoid a fee."
+    },
+    {
+      "q": "What is your cancellation policy?",
+      "a": "We require 24 hours notice for cancellations. Failure to do so may result in a cancellation fee."
+    }
+  ]
+}
